@@ -1,0 +1,15 @@
+# Compiled objects and binaries
+*.o
+*.a
+myprog
+server
+client
+
+# Java compiled
+*.class
+
+# Doxygen generated output
+doc/
+
+# macOS
+.DS_Store
